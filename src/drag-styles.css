@@ -1,0 +1,58 @@
+/* Drag and Drop Hand Cursor Styling */
+
+/* Generic rules - draggable items */
+[data-rbd-drag-handle-draggable-id] {
+  cursor: grab !important;
+  user-select: none;
+  transition: all 0.2s ease;
+}
+
+/* When actively dragging */
+[data-rbd-drag-handle-draggable-id]:active {
+  cursor: grabbing !important;
+}
+
+/* When dragging anywhere on the page */
+body[style*="cursor"] [data-rbd-drag-handle-draggable-id] {
+  cursor: grabbing !important;
+}
+
+/* Droppable zones should indicate they can receive items */
+[data-rbd-droppable-id] {
+  position: relative;
+  min-height: 50px;
+  transition: background-color 0.2s ease;
+}
+
+/* Highlight droppable zone when dragging over it */
+[data-rbd-droppable-id].drag-over {
+  background-color: rgba(59, 130, 246, 0.1) !important;
+  border: 2px dashed #3b82f6;
+}
+
+/* Make dragged item semi-transparent */
+[data-rbd-draggable-id][style*="transform"] {
+  opacity: 0.8;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+/* Ensure z-index for dragging */
+[data-rbd-draggable-context-id] {
+  z-index: 1000 !important;
+}
+
+/* Style for the rule cards to show they're draggable */
+.draggable-rule-card {
+  cursor: grab;
+  transition: all 0.2s ease;
+}
+
+.draggable-rule-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.draggable-rule-card:active {
+  cursor: grabbing;
+  transform: scale(0.98);
+}

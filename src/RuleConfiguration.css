@@ -1,0 +1,270 @@
+/* Fix for file upload visibility and styling in Rule Configuration workflow */
+
+/* Make sure all text is dark/black on white backgrounds */
+.workflow-header h2,
+.workflow-header p,
+.workflow-steps .step,
+.file-upload p,
+.upload-content p,
+.header-selection h2,
+.header-selection p,
+.header-name,
+.rule-assignment h2,
+.rule-assignment p,
+.rule-assignment h3,
+.rule-assignment h4,
+.rule-review h2,
+.rule-review p,
+.config-item h3 {
+  color: #111827 !important; /* Dark gray/black text */
+}
+
+/* Upload button styling */
+.btn-primary {
+  background-color: #2563eb !important;
+  color: white !important;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8 !important;
+}
+
+.btn-primary:disabled {
+  background-color: #9ca3af !important;
+  cursor: not-allowed;
+}
+
+/* File upload zone */
+.upload-zone {
+  border: 2px dashed #d1d5db;
+  border-radius: 0.75rem;
+  padding: 3rem;
+  text-align: center;
+  background-color: white;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.upload-zone:hover {
+  border-color: #3b82f6;
+  background-color: #f9fafb;
+}
+
+.upload-zone.active {
+  border-color: #2563eb;
+  background-color: #eff6ff;
+}
+
+.upload-content {
+  color: #374151 !important;
+}
+
+.upload-content p {
+  margin: 0.5rem 0;
+  color: #1f2937 !important;
+}
+
+/* File input hidden */
+.file-input {
+  display: none;
+}
+
+/* Workflow steps indicator */
+.workflow-steps {
+  display: flex;
+  gap: 1rem;
+  margin: 2rem 0;
+  justify-content: center;
+}
+
+.workflow-steps .step {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  background-color: #e5e7eb;
+  color: #6b7280 !important;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.workflow-steps .step.active {
+  background-color: #2563eb;
+  color: white !important;
+}
+
+/* Header selection checkboxes */
+.headers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.header-item {
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  background-color: white;
+}
+
+.header-item label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  color: #111827 !important;
+}
+
+.header-item input[type="checkbox"] {
+  width: 1.25rem;
+  height: 1.25rem;
+  cursor: pointer;
+}
+
+/* Rule assignment */
+.rules-config {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.header-config {
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  background-color: white;
+}
+
+.header-config h3 {
+  margin: 0 0 1rem 0;
+  color: #111827 !important;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.assigned-rules,
+.available-rules {
+  margin: 1rem 0;
+}
+
+.assigned-rules h4,
+.available-rules h4 {
+  margin: 0 0 0.75rem 0;
+  color: #374151 !important;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.assigned-rule {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  margin: 0.25rem;
+  background-color: #dbeafe;
+  border-radius: 0.375rem;
+  color: #1e40af !important;
+  font-weight: 500;
+}
+
+.assigned-rule button {
+  background: none;
+  border: none;
+  color: #dc2626;
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 0 0.25rem;
+}
+
+.rule-button {
+  padding: 0.5rem 1rem;
+  margin: 0.25rem;
+  border: 1px solid #3b82f6;
+  border-radius: 0.375rem;
+  background-color: white;
+  color: #2563eb !important;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.rule-button:hover {
+  background-color: #eff6ff;
+}
+
+.rule-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  border-color: #d1d5db;
+  color: #9ca3af !important;
+}
+
+/* Step actions */
+.step-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Config review */
+.config-review {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.config-item {
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  background-color: white;
+}
+
+.config-item h3 {
+  margin: 0 0 1rem 0;
+  color: #111827 !important;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.rules-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.rule-tag {
+  padding: 0.5rem 1rem;
+  background-color: #dbeafe;
+  border-radius: 0.375rem;
+  color: #1e40af !important;
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+/* Secondary button */
+.btn-secondary {
+  background-color: white !important;
+  color: #374151 !important;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid #d1d5db !important;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: #f9fafb !important;
+  border-color: #9ca3af !important;
+}

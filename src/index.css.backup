@@ -1,0 +1,1724 @@
+/* 
+Data Sync AI Enterprise - Complete Styling
+Professional enterprise-grade UI for multi-tenant data validation platform
+*/
+
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: #333;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Loading Component */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 1.2rem;
+  color: #fff;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+}
+
+/* Authentication Styles */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+}
+
+.auth-box {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 450px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-header h1 {
+  color: #1e3c72;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.auth-header p {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.auth-form h2 {
+  color: #1e3c72;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group input {
+  padding: 15px;
+  border: 2px solid #e1e5e9;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: #fff;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #2a5298;
+  box-shadow: 0 0 0 3px rgba(42, 82, 152, 0.1);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(42, 82, 152, 0.3);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 15px;
+  color: #666;
+}
+
+.auth-switch button {
+  background: none;
+  border: none;
+  color: #2a5298;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-left: 5px;
+}
+
+.auth-message {
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+.auth-message.success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.auth-message.error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.demo-credentials {
+  margin-top: 25px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: #495057;
+}
+
+.demo-credentials p {
+  margin: 3px 0;
+}
+
+/* Header Styles */
+.header {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.header-brand h1 {
+  color: #1e3c72;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.header-user {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-user span:first-child {
+  color: #495057;
+  font-weight: 500;
+}
+
+.role-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.role-badge.admin {
+  background: #dc3545;
+  color: white;
+}
+
+.role-badge.tenant {
+  background: #fd7e14;
+  color: white;
+}
+
+.role-badge.user {
+  background: #17a2b8;
+  color: white;
+}
+
+.btn-logout {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-logout:hover {
+  background: #c82333;
+  transform: translateY(-1px);
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+}
+
+/* Dashboard Common Styles */
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #fff;
+}
+
+.dashboard-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.dashboard-header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.stat-card h3 {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  opacity: 0.8;
+  font-weight: 500;
+}
+
+.stat-value {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* User Management */
+.user-management {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.user-management h2 {
+  color: #1e3c72;
+  margin-bottom: 25px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.users-table {
+  overflow-x: auto;
+}
+
+.users-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.users-table th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  padding: 20px 15px;
+  text-align: left;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.85rem;
+}
+
+.users-table td {
+  padding: 18px 15px;
+  border-bottom: 1px solid #e9ecef;
+  vertical-align: middle;
+}
+
+.users-table tr:hover {
+  background: #f8f9fa;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.approved {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-badge.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.role-select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 2px solid #e1e5e9;
+  background: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.role-select.admin {
+  border-color: #dc3545;
+  color: #dc3545;
+}
+
+.role-select.tenant {
+  border-color: #fd7e14;
+  color: #fd7e14;
+}
+
+.role-select.user {
+  border-color: #17a2b8;
+  color: #17a2b8;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.btn-approve {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-approve:hover {
+  background: #218838;
+  transform: translateY(-1px);
+}
+
+.btn-reject {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-reject:hover {
+  background: #c82333;
+  transform: translateY(-1px);
+}
+
+.approved-text {
+  color: #28a745;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+/* User Dashboard Specific */
+.main-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.action-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.action-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.action-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.action-card p {
+  opacity: 0.9;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.card-icon {
+  font-size: 3rem;
+  opacity: 0.3;
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+}
+
+/* File Upload */
+.file-upload {
+  margin-bottom: 30px;
+}
+
+.upload-zone {
+  border: 3px dashed rgba(255, 255, 255, 0.3);
+  border-radius: 15px;
+  padding: 60px 40px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.upload-zone.active {
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.1);
+  transform: scale(1.02);
+}
+
+.upload-zone:hover {
+  border-color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.file-input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.upload-content {
+  color: #fff;
+  pointer-events: none;
+}
+
+.upload-content p {
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
+/* Workflow Styles */
+.user-workflow {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.workflow-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.workflow-header h2 {
+  color: #1e3c72;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.workflow-steps {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.step {
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: #e9ecef;
+  color: #6c757d;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.step.active {
+  background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.btn-secondary {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background: #545b62;
+  transform: translateY(-1px);
+}
+
+/* Header Selection */
+.header-selection {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.header-selection h2 {
+  color: #1e3c72;
+  margin-bottom: 15px;
+}
+
+.header-selection p {
+  color: #6c757d;
+  margin-bottom: 30px;
+}
+
+.headers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.header-item {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.header-item:has(input:checked) {
+  background: #e3f2fd;
+  border-color: #2a5298;
+}
+
+.header-item label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 500;
+  gap: 10px;
+}
+
+.header-item input {
+  margin: 0;
+  cursor: pointer;
+}
+
+.step-actions {
+  text-align: center;
+  padding-top: 30px;
+  border-top: 1px solid #e9ecef;
+}
+
+/* Rule Assignment */
+.rule-assignment {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.rule-assignment h2 {
+  color: #1e3c72;
+  margin-bottom: 15px;
+}
+
+.rule-assignment p {
+  color: #6c757d;
+  margin-bottom: 30px;
+}
+
+.rules-config {
+  display: grid;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.header-config {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e9ecef;
+}
+
+.header-config h3 {
+  color: #1e3c72;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+.assigned-rules {
+  margin-bottom: 20px;
+}
+
+.assigned-rules h4 {
+  color: #495057;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+.assigned-rule {
+  display: inline-flex;
+  align-items: center;
+  background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.assigned-rule button {
+  background: none;
+  border: none;
+  color: white;
+  margin-left: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.assigned-rule button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.available-rules {
+  margin-top: 15px;
+}
+
+.available-rules h4 {
+  color: #495057;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+.rule-button {
+  background: #fff;
+  border: 2px solid #e9ecef;
+  color: #495057;
+  padding: 8px 16px;
+  border-radius: 6px;
+  margin: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.rule-button:hover:not(:disabled) {
+  border-color: #2a5298;
+  color: #2a5298;
+  transform: translateY(-1px);
+}
+
+.rule-button:disabled {
+  background: #e9ecef;
+  color: #adb5bd;
+  cursor: not-allowed;
+}
+
+/* Rule Review */
+.rule-review {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.rule-review h2 {
+  color: #1e3c72;
+  margin-bottom: 15px;
+}
+
+.rule-review p {
+  color: #6c757d;
+  margin-bottom: 30px;
+}
+
+.config-review {
+  display: grid;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.config-item {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 4px solid #2a5298;
+}
+
+.config-item h3 {
+  color: #1e3c72;
+  margin-bottom: 10px;
+}
+
+.rules-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.rule-tag {
+  background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Validation Results */
+.validation-errors {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.validation-errors h3 {
+  color: #1e3c72;
+  margin-bottom: 20px;
+}
+
+.validation-summary {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.validation-summary p {
+  margin: 0;
+  font-weight: 600;
+  color: #495057;
+}
+
+.errors-list {
+  background: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.errors-list h4 {
+  color: #dc3545;
+  margin-bottom: 15px;
+}
+
+.error-item {
+  padding: 10px;
+  border-bottom: 1px solid #f1f3f4;
+  color: #495057;
+}
+
+.error-item:last-child {
+  border-bottom: none;
+}
+
+/* Data Correction */
+.data-correction {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.data-correction h3 {
+  color: #1e3c72;
+  margin-bottom: 15px;
+}
+
+.data-correction p {
+  color: #6c757d;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+/* History Section */
+.history-section {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  padding: 30px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.history-section h2 {
+  color: #1e3c72;
+  margin-bottom: 25px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.history-table {
+  overflow-x: auto;
+}
+
+.history-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.history-table th {
+  background: linear-gradient(135deg, #495057 0%, #343a40 100%);
+  color: #fff;
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.8rem;
+}
+
+.history-table td {
+  padding: 15px;
+  border-bottom: 1px solid #e9ecef;
+  vertical-align: middle;
+}
+
+.history-table tr:hover {
+  background: #f8f9fa;
+}
+
+.btn-danger {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-left: 5px;
+}
+
+.btn-danger:hover {
+  background: #c82333;
+  transform: translateY(-1px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header {
+    padding: 15px 20px;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .header-user {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .main-content {
+    padding: 20px 15px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 2rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .main-actions {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .workflow-header {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .workflow-steps {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .step {
+    font-size: 0.75rem;
+    padding: 6px 12px;
+  }
+
+  .auth-box {
+    margin: 10px;
+    padding: 30px 25px;
+  }
+
+  .users-table,
+  .history-table {
+    font-size: 0.85rem;
+  }
+
+  .users-table th,
+  .users-table td,
+  .history-table th,
+  .history-table td {
+    padding: 10px 8px;
+  }
+
+  .actions {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .btn-approve,
+  .btn-reject,
+  .btn-secondary {
+    font-size: 0.75rem;
+    padding: 5px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .stat-value {
+    font-size: 2rem;
+  }
+
+  .action-card {
+    padding: 25px 20px;
+  }
+
+  .action-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .upload-zone {
+    padding: 40px 20px;
+  }
+
+  .upload-content p {
+    font-size: 1rem;
+  }
+}
+
+/* Animation Classes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.slide-in {
+  animation: slideIn 0.4s ease forwards;
+}
+
+/* Loading Animations */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinning {
+  animation: spin 1s linear infinite;
+}
+
+/* Success/Error States */
+.success-message {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.error-message {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Focus States for Accessibility */
+*:focus {
+  outline: 2px solid #2a5298;
+  outline-offset: 2px;
+}
+
+button:focus,
+select:focus,
+input:focus {
+  outline: 2px solid #2a5298;
+  outline-offset: 2px;
+}
+
+/* Print Styles */
+@media print {
+  .btn-logout,
+  .actions,
+  .workflow-steps {
+    display: none;
+  }
+
+  .main-content {
+    background: none;
+  }
+
+  .user-management,
+  .history-section {
+    background: none;
+    box-shadow: none;
+  }
+}
+
+/* ========================================================================= */
+/* RULE CONFIGURATION FIX - Text Visibility and Button Styling */
+/* ========================================================================= */
+
+/* Make all text in workflow dark/black for visibility on white background */
+.workflow-header h2,
+.workflow-header p,
+.workflow-steps .step,
+.file-upload p,
+.upload-content p,
+.upload-zone p,
+.header-selection h2,
+.header-selection p,
+.header-name,
+.rule-assignment h2,
+.rule-assignment h3,
+.rule-assignment h4,
+.rule-review h2,
+.rule-review p,
+.config-item h3 {
+  color: #111827 !important;
+}
+
+/* Primary button styling - Upload buttons */
+.btn-primary {
+  background-color: #2563eb !important;
+  color: white !important;
+  border: none !important;
+  padding: 0.75rem 1.5rem !important;
+  border-radius: 0.5rem !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: background-color 0.2s ease !important;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #1d4ed8 !important;
+}
+
+.btn-primary:disabled {
+  background-color: #9ca3af !important;
+  cursor: not-allowed !important;
+  opacity: 0.6 !important;
+}
+
+/* File upload zone styling */
+.upload-zone {
+  background-color: white !important;
+  border: 2px dashed #d1d5db !important;
+  border-radius: 0.75rem !important;
+  padding: 3rem !important;
+  text-align: center !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+.upload-zone:hover {
+  border-color: #3b82f6 !important;
+  background-color: #f9fafb !important;
+}
+
+.upload-zone.active {
+  border-color: #2563eb !important;
+  background-color: #eff6ff !important;
+}
+
+/* Upload content text */
+.upload-content {
+  color: #374151 !important;
+}
+
+.upload-content p {
+  margin: 0.5rem 0 !important;
+  color: #1f2937 !important;
+  font-size: 1rem !important;
+}
+
+/* Hide file input but keep it functional */
+.file-input {
+  display: none !important;
+}
+
+/* Workflow steps indicator */
+.workflow-steps {
+  display: flex;
+  gap: 1rem;
+  margin: 2rem 0;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.workflow-steps .step {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  background-color: #e5e7eb;
+  color: #6b7280 !important;
+  font-weight: 500;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.workflow-steps .step.active {
+  background-color: #2563eb;
+  color: white !important;
+}
+
+/* Header selection grid */
+.headers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.header-item {
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  background-color: white;
+  transition: all 0.2s;
+}
+
+.header-item:hover {
+  border-color: #3b82f6;
+  background-color: #f9fafb;
+}
+
+.header-item label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  color: #111827 !important;
+  font-weight: 500;
+}
+
+.header-item input[type="checkbox"] {
+  width: 1.25rem;
+  height: 1.25rem;
+  cursor: pointer;
+  accent-color: #2563eb;
+}
+
+/* Rule assignment styling */
+.rules-config {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.header-config {
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  background-color: white;
+}
+
+.header-config h3 {
+  margin: 0 0 1rem 0;
+  color: #111827 !important;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.assigned-rules,
+.available-rules {
+  margin: 1rem 0;
+}
+
+.assigned-rules h4,
+.available-rules h4 {
+  margin: 0 0 0.75rem 0;
+  color: #374151 !important;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.assigned-rule {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  margin: 0.25rem;
+  background-color: #dbeafe;
+  border-radius: 0.375rem;
+  color: #1e40af !important;
+  font-weight: 500;
+}
+
+.assigned-rule button {
+  background: none;
+  border: none;
+  color: #dc2626;
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 0 0.25rem;
+  line-height: 1;
+}
+
+.assigned-rule button:hover {
+  color: #991b1b;
+}
+
+.rule-button {
+  padding: 0.5rem 1rem;
+  margin: 0.25rem;
+  border: 1px solid #3b82f6;
+  border-radius: 0.375rem;
+  background-color: white;
+  color: #2563eb !important;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.rule-button:hover:not(:disabled) {
+  background-color: #eff6ff;
+  border-color: #2563eb;
+}
+
+.rule-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  border-color: #d1d5db;
+  color: #9ca3af !important;
+}
+
+/* Step actions footer */
+.step-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Config review */
+.config-review {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.config-item {
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  background-color: white;
+}
+
+.config-item h3 {
+  margin: 0 0 1rem 0;
+  color: #111827 !important;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.rules-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.rule-tag {
+  padding: 0.5rem 1rem;
+  background-color: #dbeafe;
+  border-radius: 0.375rem;
+  color: #1e40af !important;
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+/* Secondary button */
+.btn-secondary {
+  background-color: white !important;
+  color: #374151 !important;
+  padding: 0.75rem 1.5rem !important;
+  border-radius: 0.5rem !important;
+  border: 1px solid #d1d5db !important;
+  cursor: pointer !important;
+  font-weight: 600 !important;
+  transition: all 0.2s !important;
+}
+
+.btn-secondary:hover {
+  background-color: #f9fafb !important;
+  border-color: #9ca3af !important;
+}
+
+/* Validation errors display */
+.validation-errors {
+  padding: 2rem;
+  background-color: white;
+  border-radius: 0.75rem;
+}
+
+.validation-errors h3,
+.validation-errors h4 {
+  color: #111827 !important;
+}
+
+.validation-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.validation-summary p {
+  padding: 1rem;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+  color: #111827 !important;
+  font-weight: 600;
+}
+
+.errors-list {
+  margin-top: 1.5rem;
+}
+
+.error-item {
+  padding: 0.75rem 1rem;
+  margin: 0.5rem 0;
+  background-color: #fef2f2;
+  border-left: 4px solid #dc2626;
+  border-radius: 0.375rem;
+  color: #991b1b !important;
+}
+
+/* Data correction */
+.data-correction {
+  padding: 2rem;
+  background-color: white;
+  border-radius: 0.75rem;
+}
+
+.data-correction h3 {
+  color: #111827 !important;
+  margin-bottom: 1rem;
+}
+
+.data-correction p {
+  color: #374151 !important;
+  margin-bottom: 1.5rem;
+}
+
+/* ============================================ */
+/* CRITICAL FIX FOR UPLOAD AND VISIBILITY ISSUES */
+/* ============================================ */
+
+/* Fix upload button to be visible and clickable */
+button {
+  opacity: 1 !important;
+  visibility: visible !important;
+  cursor: pointer !important;
+}
+
+/* Specific fix for upload button */
+button:contains("UPLOAD"),
+[class*="upload"] button {
+  background-color: #3b82f6 !important;
+  color: white !important;
+  padding: 0.75rem 2rem !important;
+  border-radius: 0.5rem !important;
+  font-weight: 600 !important;
+  border: none !important;
+  transition: all 0.2s !important;
+}
+
+/* Hover state */
+button:hover:not(:disabled) {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3) !important;
+}
+
+/* Primary button style */
+.btn-primary,
+button[type="submit"],
+button[type="button"] {
+  background-color: #3b82f6 !important;
+  color: white !important;
+}
+
+.btn-primary:hover,
+button[type="submit"]:hover,
+button[type="button"]:hover {
+  background-color: #2563eb !important;
+}
+
+/* Disabled state */
+button:disabled {
+  background-color: #9ca3af !important;
+  cursor: not-allowed !important;
+  opacity: 0.5 !important;
+}
+
+/* Fix file drop zone visibility */
+.file-drop-zone,
+.upload-area,
+.upload-section,
+[class*="upload"] {
+  background-color: #f9fafb !important;
+  border: 2px dashed #9ca3af !important;
+  border-radius: 0.75rem !important;
+  padding: 2rem !important;
+  min-height: 200px !important;
+}
+
+/* Ensure all text in upload area is visible */
+.file-drop-zone *,
+.upload-area *,
+.upload-section *,
+[class*="upload"] * {
+  color: #111827 !important;
+}
+
+/* Fix selected file display */
+.file-info,
+.selected-file,
+[class*="file-info"] {
+  color: #111827 !important;
+  background-color: #eff6ff !important;
+  padding: 1rem !important;
+  border-radius: 0.5rem !important;
+  margin: 1rem 0 !important;
+  font-weight: 500 !important;
+  border: 1px solid #bfdbfe !important;
+}
+
+/* Global text visibility fix */
+h1, h2, h3, h4, h5, h6, p, span, div, label, td, th {
+  color: #111827 !important;
+}
+
+/* Fix workflow container visibility */
+.rule-config-container *,
+.workflow-container *,
+.dashboard-container * {
+  color: #111827 !important;
+}
+
+/* Fix step indicators */
+.step-indicator {
+  background-color: white !important;
+  color: #6b7280 !important;
+  border: 2px solid #e5e7eb !important;
+}
+
+.step-indicator.active {
+  background-color: #3b82f6 !important;
+  color: white !important;
+  border-color: #3b82f6 !important;
+}
+
+/* Fix input elements */
+input[type="file"] + label {
+  background-color: #eff6ff !important;
+  color: #3b82f6 !important;
+  padding: 0.75rem 2rem !important;
+  border-radius: 0.5rem !important;
+  cursor: pointer !important;
+  font-weight: 600 !important;
+  display: inline-block !important;
+}
+
+input[type="file"] + label:hover {
+  background-color: #dbeafe !important;
+}
+
+/* Secondary buttons */
+.btn-secondary {
+  background-color: white !important;
+  color: #374151 !important;
+  border: 1px solid #d1d5db !important;
+}
+
+.btn-secondary:hover {
+  background-color: #f9fafb !important;
+  border-color: #9ca3af !important;
+}
+/* ============================================ */
+/* UPLOAD FIX APPLIED - DO NOT DUPLICATE */
+/* ============================================ */
+
+/* Make all upload areas clickable */
+.file-drop-zone,
+.upload-area,
+.upload-section,
+div[style*="dashed"] {
+  cursor: pointer !important;
+  position: relative !important;
+  background-color: #f9fafb !important;
+  transition: all 0.3s !important;
+}
+
+.file-drop-zone:hover,
+.upload-area:hover,
+.upload-section:hover,
+div[style*="dashed"]:hover {
+  background-color: #eff6ff !important;
+  border-color: #3b82f6 !important;
+}
+
+/* Ensure all buttons are visible */
+button {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+/* Upload button specific styles */
+button:contains("UPLOAD"),
+[class*="upload"] button {
+  background-color: #3b82f6 !important;
+  color: white !important;
+  padding: 0.75rem 2rem !important;
+  border-radius: 0.5rem !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  border: none !important;
+}
+
+button:contains("UPLOAD"):hover,
+[class*="upload"] button:hover {
+  background-color: #2563eb !important;
+  transform: translateY(-2px) !important;
+}
+
+/* Fix text visibility globally */
+h1, h2, h3, h4, h5, h6, p, span, div, label {
+  color: #111827 !important;
+}
+
+/* File info display */
+.file-info,
+.selected-file {
+  background-color: #eff6ff !important;
+  padding: 1rem !important;
+  border-radius: 0.5rem !important;
+  color: #1e40af !important;
+  margin: 1rem 0 !important;
+}
